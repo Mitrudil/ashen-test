@@ -1,0 +1,272 @@
+{
+  "act": 2,
+  "title": "Żelazne Prawo",
+  "status": "zgodny z Rozdziałem II Starć — Ziemie Bezprawia; balans później",
+  "bosses": [
+    {
+      "id": 7,
+      "name": "Komendant Północnej Bramy",
+      "location": "Posterunek Północny",
+      "difficulty": "Trudny+",
+      "kind": "Poborca szlaków",
+      "summary": "Dowodzi posterunkiem pobierającym haracz od karawan. Jego upadek otwiera drogę na Ziemie Bezprawia.",
+      "min_players": 1,
+      "max_players": 5,
+      "act": 2,
+      "enemies": [
+        {
+          "name": "Komendant Północnej Bramy",
+          "role": "Dowódca posterunku",
+          "hp": 1100,
+          "armor": 31,
+          "dodge": 15,
+          "acc": 24,
+          "attacks": [
+            {
+              "name": "Impuls zakłócający",
+              "min": 24,
+              "max": 38,
+              "power": 1,
+              "accuracy": 10,
+              "critPp": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Wilki Czarnej Linii",
+      "location": "Opuszczony Węzeł Kolejowy",
+      "difficulty": "Trudny+",
+      "kind": "Elitarni najemnicy",
+      "summary": "Dwoje elitarnych zabójców gangu Czarnej Linii, znanego ze Starć. Kontrolują szlaki handlowe i usuwają świadków.",
+      "min_players": 1,
+      "max_players": 5,
+      "act": 2,
+      "enemies": [
+        {
+          "name": "Wilk — Snajper",
+          "role": "Egzekutor szlaków",
+          "hp": 800,
+          "armor": 22,
+          "dodge": 24,
+          "acc": 27,
+          "attacks": [
+            {
+              "name": "Precyzyjny strzał",
+              "min": 27,
+              "max": 43,
+              "power": 1,
+              "accuracy": 13,
+              "critPp": 9
+            }
+          ]
+        },
+        {
+          "name": "Wilk — Ostrze",
+          "role": "Egzekutor szlaków",
+          "hp": 950,
+          "armor": 36,
+          "dodge": 13,
+          "acc": 19,
+          "attacks": [
+            {
+              "name": "Salwa śrutowa",
+              "min": 23,
+              "max": 36,
+              "power": 1,
+              "accuracy": 6,
+              "critPp": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Chemik Czarnych Pieców",
+      "location": "Rafineria Czarnych Pieców",
+      "difficulty": "Bardzo trudny",
+      "kind": "Chemik nielegalnej rafinerii",
+      "summary": "Wytwarza paliwo oraz ładunki wybuchowe dla band Egzekutora. Jego rafineria napędza wojnę o szlaki.",
+      "min_players": 1,
+      "max_players": 5,
+      "act": 2,
+      "enemies": [
+        {
+          "name": "Chemik Czarnych Pieców",
+          "role": "Chemik rafinerii",
+          "hp": 1900,
+          "armor": 38,
+          "dodge": 5,
+          "acc": 23,
+          "attacks": [
+            {
+              "name": "Chmura żrących zarodników",
+              "min": 31,
+              "max": 48,
+              "power": 1,
+              "accuracy": 9,
+              "critPp": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Strażnicy Żelaznego Konwoju",
+      "location": "Droga Żelaznych Wraków",
+      "difficulty": "Bardzo trudny",
+      "kind": "Ochrona konwoju",
+      "summary": "Dwaj dowódcy osłaniają transporty broni, paliwa i zagrabionych zapasów dla Egzekutora.",
+      "min_players": 1,
+      "max_players": 5,
+      "act": 2,
+      "enemies": [
+        {
+          "name": "Strażnik Pancerny",
+          "role": "Strażnik konwoju",
+          "hp": 1450,
+          "armor": 44,
+          "dodge": 11,
+          "acc": 28,
+          "attacks": [
+            {
+              "name": "Karabin szynowy",
+              "min": 34,
+              "max": 54,
+              "power": 1,
+              "accuracy": 10,
+              "critPp": 8
+            }
+          ]
+        },
+        {
+          "name": "Strażnik Strzelec",
+          "role": "Strażnik konwoju",
+          "hp": 1100,
+          "armor": 59,
+          "dodge": 4,
+          "acc": 20,
+          "attacks": [
+            {
+              "name": "Uderzenie siłownika",
+              "min": 27,
+              "max": 42,
+              "power": 1,
+              "accuracy": 4,
+              "critPp": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Sąd Czerwonego Placu",
+      "location": "Czerwony Plac",
+      "difficulty": "Ekstremalny",
+      "kind": "Trybunał Egzekutora",
+      "summary": "Trzej wykonawcy prawa Egzekutora: Sędzia, Kat i Łowca. Odpowiadają za sądy nad ludźmi z wolnych osad.",
+      "min_players": 1,
+      "max_players": 5,
+      "act": 2,
+      "enemies": [
+        {
+          "name": "Sędzia Czerwonego Placu",
+          "role": "Wykonawca prawa",
+          "hp": 1250,
+          "armor": 67,
+          "dodge": 3,
+          "acc": 18,
+          "attacks": [
+            {
+              "name": "Młot kwarantanny",
+              "min": 29,
+              "max": 46,
+              "power": 1,
+              "accuracy": 5,
+              "critPp": 3
+            }
+          ]
+        },
+        {
+          "name": "Kat Żelaznego Sądu",
+          "role": "Wykonawca prawa",
+          "hp": 970,
+          "armor": 33,
+          "dodge": 18,
+          "acc": 31,
+          "attacks": [
+            {
+              "name": "Impuls gaśniczy",
+              "min": 26,
+              "max": 42,
+              "power": 1,
+              "accuracy": 12,
+              "critPp": 7
+            }
+          ]
+        },
+        {
+          "name": "Łowca Skazańców",
+          "role": "Wykonawca prawa",
+          "hp": 1050,
+          "armor": 29,
+          "dodge": 19,
+          "acc": 35,
+          "attacks": [
+            {
+              "name": "Seria egzekucyjna",
+              "min": 36,
+              "max": 55,
+              "power": 1,
+              "accuracy": 12,
+              "critPp": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Marszałek Bezprawia",
+      "location": "Żelazna Cytadela",
+      "difficulty": "Ekstremalny+",
+      "kind": "Naczelny dowódca Egzekutora",
+      "summary": "Finał Aktu II. Dowodzi wojskami Egzekutora i trzyma w ryzach szlaki, konwoje oraz osady. Jego klęska osłabia władzę Egzekutora.",
+      "min_players": 1,
+      "max_players": 5,
+      "act": 2,
+      "enemies": [
+        {
+          "name": "Marszałek Bezprawia",
+          "role": "Dowódca armii",
+          "hp": 3700,
+          "armor": 55,
+          "dodge": 8,
+          "acc": 34,
+          "attacks": [
+            {
+              "name": "Fala rezonansowa",
+              "min": 40,
+              "max": 64,
+              "power": 1,
+              "accuracy": 11,
+              "critPp": 10
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "storyContinuity": {
+    "starciaChapter": "II — Ziemie Bezprawia",
+    "starciaAntagonist": "Egzekutor",
+    "expeditionFocus": "Jego posterunki, gang Czarnej Linii, rafineria, konwoje, trybunał i naczelny dowódca",
+    "act3Reserved": "Skażona Strefa, zarodniki, kwarantanna, anomalie i Matka Skażenia",
+    "canonicalSource": "test-build281/js/game.js — ROZDZIAŁ II oraz ROZDZIAŁ III"
+  }
+}

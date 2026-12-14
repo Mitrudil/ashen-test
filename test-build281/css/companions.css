@@ -1,0 +1,222 @@
+/* ASHEN 281 — Towarzysze: pojedyncze oryginalne grafiki ramek, bez kafelkowego tla.
+   Ramki z panel-metal.webp uzywaja dziewieciu wycinkow, bez powielania pelnego obrazu. */
+.ashen-premium-shell .ashen-companion-screen {
+ --ashen-pet-metal:url('../assets/ui-281/panel-metal.webp');
+ color:#e7d6bb;
+}
+.ashen-premium-shell .ashen-companion-screen .premium-hero,
+.ashen-premium-shell .ashen-companion-screen .premium-active,
+.ashen-premium-shell .ashen-companion-screen .premium-choice,
+.ashen-premium-shell .ashen-companion-screen .premium-section-title,
+.ashen-premium-shell .ashen-companion-screen .ashen-companion-next{
+ background:#111416!important;
+ background-image:none!important;
+ border:solid transparent!important;
+ border-width:12px 15px!important;
+ border-image-source:var(--ashen-pet-metal)!important;
+ border-image-slice:48 69 48 69!important;
+ border-image-width:12px 15px!important;
+ border-image-repeat:stretch!important;
+ border-radius:0!important;
+ box-shadow:inset 0 0 20px #0007,0 6px 16px #0007!important;
+ overflow:visible!important;
+ min-width:0;
+}
+.ashen-premium-shell .ashen-companion-screen .premium-hero{
+ padding:10px 14px!important;
+}
+.ashen-premium-shell .ashen-companion-screen .premium-active{
+ display:grid!important;
+ grid-template-columns:minmax(245px,345px) minmax(0,1fr)!important;
+ column-gap:23px!important;
+ row-gap:12px!important;
+ align-items:start!important;
+ padding:15px!important;
+ margin-top:14px;
+}
+.ashen-premium-shell .ashen-companion-screen .premium-active-picture{
+ grid-row:1 / span 2;
+ width:100%!important;
+ height:auto!important;
+ aspect-ratio:760/460!important;
+ min-height:200px!important;
+ max-height:none!important;
+ padding:0!important;
+ display:block!important;
+ border:0!important;border-image:none!important;
+ border-radius:0!important;background:#10171a!important;
+ overflow:hidden!important;
+}
+.ashen-premium-shell .ashen-companion-screen .premium-active-picture img{
+ display:block!important;width:100%!important;height:100%!important;
+ object-fit:contain!important;object-position:center!important;
+ padding:0!important;
+}
+.ashen-premium-shell .ashen-companion-screen .premium-active-copy{
+ grid-column:2;min-width:0;align-self:start;
+}
+.ashen-premium-shell .ashen-companion-screen .premium-active>button{
+ grid-column:2!important;grid-row:auto!important;
+ justify-self:start!important;align-self:start!important;
+ max-width:100%;
+}
+.ashen-premium-shell .ashen-companion-screen .premium-choices.companions{
+ display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;
+}
+.ashen-premium-shell .ashen-companion-screen .premium-choice{
+ display:flex;flex-direction:column;
+ padding:6px!important;
+}
+.ashen-premium-shell .ashen-companion-screen .premium-choice-image{
+ height:auto!important;
+ aspect-ratio:760/460!important;
+ min-height:0!important;
+ padding:0!important;
+ border:0!important;border-image:none!important;border-radius:0!important;
+ background:#10171a!important;
+ overflow:hidden!important;
+}
+.ashen-premium-shell .ashen-companion-screen .premium-choice-image img{
+ display:block!important;width:100%!important;height:100%!important;
+ object-fit:contain!important;object-position:center!important;padding:0!important;
+}
+.ashen-premium-shell .ashen-companion-screen .premium-choice-body{
+ padding:10px!important;
+ background:transparent!important;
+}
+.ashen-premium-shell .ashen-companion-screen .premium-section-title{
+ padding:7px 12px!important;margin:17px 0 12px!important;
+}
+.ashen-premium-shell .ashen-companion-screen .ashen-companion-next{
+ padding:7px 10px!important;
+ display:flex;flex-direction:column;gap:6px;
+ margin:14px 0 8px;max-width:560px;
+ border-width:9px 12px!important;
+ border-image-width:9px 12px!important;
+}
+.ashen-companion-next-head{
+ color:#d5ae78;letter-spacing:.07em;
+ font:700 11px/1.35 Georgia,serif;
+}
+.ashen-companion-next strong{color:#f3ddb5;font-size:14px}
+.ashen-companion-next small{color:#bcc3bd;font-size:11px;line-height:1.45}
+.ashen-companion-next.completed strong{color:#a7d39b}
+.ashen-premium-shell .ashen-companion-screen button[data-companion],
+.ashen-premium-shell .ashen-companion-screen button[data-companion-upgrade],
+.ashen-premium-shell .ashen-companion-screen button[data-page="bunker"]{
+ cursor:pointer!important;appearance:none!important;
+ border:solid transparent!important;border-width:9px 13px!important;
+ border-image-source:url('../assets/ui/buttons-v121/normal.webp')!important;
+ border-image-slice:60 105 60 105 fill!important;
+ border-image-width:9px 13px!important;
+ border-image-repeat:stretch!important;
+ background:transparent!important;
+ border-radius:0!important;box-shadow:none!important;
+ color:#f1d8a6!important;
+ font:700 13px/1.2 Georgia,serif!important;
+ min-height:45px;padding:8px 13px!important;
+ text-align:center;
+}
+.ashen-premium-shell .ashen-companion-screen button[data-companion]:not(:disabled):hover,
+.ashen-premium-shell .ashen-companion-screen button[data-companion-upgrade]:not(:disabled):hover,
+.ashen-premium-shell .ashen-companion-screen button[data-page="bunker"]:not(:disabled):hover{
+ border-image-source:url('../assets/ui/buttons-v121/hover.webp')!important;
+}
+.ashen-premium-shell .ashen-companion-screen button:disabled{
+ opacity:.52!important;cursor:default!important;
+}
+.ashen-premium-shell .ashen-companion-screen .premium-btn-sub{
+ display:block;font-size:10px;color:#cab695;
+}
+@media(max-width:1130px){
+ .ashen-premium-shell .ashen-companion-screen .premium-active{grid-template-columns:minmax(200px,285px) minmax(0,1fr)!important}
+ .ashen-premium-shell .ashen-companion-screen .premium-choices.companions{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:790px){
+ .ashen-premium-shell .ashen-companion-screen .premium-active{grid-template-columns:minmax(0,1fr)!important}
+ .ashen-premium-shell .ashen-companion-screen .premium-active-picture{
+  grid-column:1;grid-row:auto;width:100%!important;max-width:600px;min-height:0!important;
+ }
+ .ashen-premium-shell .ashen-companion-screen .premium-active-copy,
+ .ashen-premium-shell .ashen-companion-screen .premium-active>button{
+  grid-column:1!important;grid-row:auto!important;
+ }
+}
+@media(max-width:590px){
+ .ashen-premium-shell .ashen-companion-screen .premium-choices.companions{grid-template-columns:minmax(0,1fr)}
+}
+
+/* Build 281 — trzy sloty ilustracji Szczura kanałowego, bez sztucznych grafik. */
+.ashen-premium-shell .ashen-companion-screen .ashen-pet-art-placeholder {
+ width:100%;height:100%;min-height:145px;
+ box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;align-items:center;
+ gap:8px;position:relative;overflow:hidden;text-align:center;padding:15px;
+ background:radial-gradient(ellipse at 48% 30%,#25302d 0%,#111819 52%,#090f12 100%);
+ color:#cfba96;
+}
+.ashen-premium-shell .ashen-companion-screen .ashen-pet-art-placeholder::before{
+ content:'';pointer-events:none;position:absolute;inset:0;
+ background:linear-gradient(125deg,transparent 30%,rgba(190,138,69,.055) 50%,transparent 73%);
+}
+.ashen-premium-shell .ashen-companion-screen .ashen-pet-placeholder-glyph{
+ font-size:clamp(34px,4vw,64px);line-height:1;filter:grayscale(.45) drop-shadow(0 6px 6px #000b);
+ position:relative;
+}
+.ashen-premium-shell .ashen-companion-screen .ashen-pet-placeholder-name{
+ position:relative;font:700 13px/1.35 Georgia,serif;letter-spacing:1px;color:#e5c99d;
+}
+.ashen-premium-shell .ashen-companion-screen .ashen-pet-placeholder-step{
+ position:relative;font:700 10px/1.35 Georgia,serif;letter-spacing:.6px;color:#98a69f;
+}
+.ashen-premium-shell .ashen-companion-screen .premium-choice-image:has(.ashen-pet-art-placeholder){
+ display:flex!important;align-items:stretch;min-height:160px!important;
+}
+.ashen-premium-shell .ashen-companion-screen .premium-active-picture:has(.ashen-pet-art-placeholder){
+ display:flex!important;align-items:stretch;
+}
+
+
+/* Build 281: podgląd trzech etapów ilustracji bez zmiany mechaniki. */
+.ashen-companion-open-gallery{display:inline-flex;align-items:center;justify-content:center;margin:8px 0;padding:8px 12px;border:1px solid #6b6356;border-radius:6px;color:#e4d7bf;background:#272824;cursor:pointer;font:inherit}
+.ashen-companion-open-gallery:hover{border-color:#c3a576;background:#343129}
+.ashen-companion-screen .ashen-roster-test{margin:8px 0 12px}
+.ashen-companion-gallery-overlay{position:fixed;inset:0;z-index:21000;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(0,0,0,.84)}
+.ashen-companion-gallery-dialog{width:min(980px,100%);max-height:95vh;overflow:auto;background:#181917;color:#e5dfd1;border:1px solid #766c5b;box-shadow:0 12px 60px #000}
+.ashen-companion-gallery-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 18px;border-bottom:1px solid #555044}
+.ashen-companion-gallery-head span{font-size:11px;letter-spacing:.14em;color:#bbad8a}
+.ashen-companion-gallery-head h3{margin:3px 0 0;font-size:21px}
+.ashen-companion-gallery-head button,.ashen-companion-gallery-controls button{border:1px solid #706857;border-radius:5px;background:#282722;color:#e4d9c6;padding:8px 12px;cursor:pointer}
+.ashen-companion-gallery-controls button.is-current{background:#324136;border-color:#789d75;color:#dcf4d8}
+.ashen-companion-gallery-image{height:min(68vh,620px);min-height:240px;padding:12px;display:grid;place-items:center;overflow:hidden}
+.ashen-companion-gallery-image img{width:100%;height:100%;object-fit:contain}
+.ashen-companion-gallery-image .ashen-pet-art-placeholder{width:100%;height:100%;min-height:240px}
+.ashen-companion-gallery-controls{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;padding:12px}
+.ashen-companion-gallery-dialog>p{text-align:center;color:#aaa391;padding:0 14px 14px;font-size:12px}
+@media(max-width:600px){.ashen-companion-gallery-image{height:48vh;min-height:180px}.ashen-companion-gallery-head h3{font-size:17px}}
+
+
+/* Obrazy Rat/Fox zostaną wyświetlone automatycznie po dodaniu do assets/rosters. */
+.ashen-companion-art-file{display:flex;align-items:stretch;justify-content:center;width:100%;height:100%;min-height:145px;overflow:hidden}
+.ashen-companion-art-file>img{display:block;width:100%;height:100%;object-fit:contain}
+.ashen-companion-art-fallback{width:100%;height:100%;min-height:145px}
+.ashen-companion-art-fallback>.ashen-pet-art-placeholder{width:100%;height:100%}
+.ashen-companion-gallery-image .ashen-companion-art-file{min-height:220px}
+
+/* Build 281: 3 zapowiedziane bestie Anomalii, wizualnie jak poziom 2 Kryjówki.
+   To statyczne, nieaktywne sloty: bez wpisów w COMPANIONS i bez logiki odblokowań. */
+.ashen-premium-shell .ashen-companion-screen .ashen-companion-upcoming-title{margin-top:24px!important}
+.ashen-premium-shell .ashen-companion-screen .ashen-companion-soon{opacity:.82;cursor:default}
+.ashen-premium-shell .ashen-companion-screen .ashen-companion-soon .premium-choice-image{display:flex!important;align-items:stretch}
+.ashen-premium-shell .ashen-companion-screen .ashen-companion-soon-preview{
+ width:100%;height:100%;min-height:145px;aspect-ratio:auto;
+ border:1px solid #374640;border-radius:0;box-sizing:border-box;
+}
+.ashen-premium-shell .ashen-companion-screen .ashen-companion-soon .premium-choice-body h3{color:#d8cab1}
+.ashen-premium-shell .ashen-companion-screen .ashen-companion-soon .premium-foot{margin-top:auto}
+.ashen-premium-shell .ashen-companion-screen .ashen-companion-soon .premium-foot button{
+ width:100%;min-height:45px;padding:8px 12px;
+ border:1px solid #756b59;border-radius:4px;
+ color:#d4be91;background:#171d1d;
+ font:700 13px/1.2 Georgia,serif;opacity:.72;cursor:default
+}
+.ashen-premium-shell .ashen-companion-screen .ashen-companion-upcoming-note{margin-top:12px}

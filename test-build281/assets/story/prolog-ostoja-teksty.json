@@ -1,0 +1,134 @@
+{
+  "scene": "prolog-ostoja-powrot",
+  "width": 1672,
+  "height": 941,
+  "language": "pl",
+  "texts": [
+    {
+      "id": "intro_label",
+      "box": [
+        18,
+        12,
+        453,
+        77
+      ],
+      "text": "OSTOJA. DZISIAJ, O ŚWICIE.",
+      "kind": "caption",
+      "fontSize": 27,
+      "fontFamily": "Noto Sans Bold",
+      "alignment": "center-with-insets",
+      "adjustment": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "pump",
+      "box": [
+        252,
+        265,
+        430,
+        344
+      ],
+      "text": "Pompa znów\nnie działa.",
+      "kind": "bubble",
+      "fontSize": 23,
+      "fontFamily": "Noto Sans SemiBold",
+      "alignment": "center-with-insets",
+      "adjustment": {
+        "x": -7,
+        "y": 1
+      }
+    },
+    {
+      "id": "nera",
+      "box": [
+        1131,
+        267,
+        1301,
+        359
+      ],
+      "text": "Karel nie wrócił\nz północy.",
+      "kind": "bubble",
+      "fontSize": 18,
+      "fontFamily": "Noto Sans SemiBold",
+      "alignment": "center-with-insets",
+      "adjustment": {
+        "x": -2,
+        "y": -4
+      }
+    },
+    {
+      "id": "boran",
+      "box": [
+        173,
+        507,
+        386,
+        610
+      ],
+      "text": "Znalazłem ślad\njego wozu.",
+      "kind": "bubble",
+      "fontSize": 24,
+      "fontFamily": "Noto Sans SemiBold",
+      "alignment": "center-with-insets",
+      "adjustment": {
+        "x": -3,
+        "y": -3
+      }
+    },
+    {
+      "id": "hero",
+      "box": [
+        876,
+        511,
+        1102,
+        606
+      ],
+      "text": "Dokąd\nprowadzi?",
+      "kind": "bubble",
+      "fontSize": 27,
+      "fontFamily": "Noto Sans SemiBold",
+      "alignment": "center-with-insets",
+      "adjustment": {
+        "x": -6,
+        "y": -8
+      }
+    },
+    {
+      "id": "road",
+      "box": [
+        19,
+        741,
+        445,
+        809
+      ],
+      "text": "PÓŁNOCNY SZLAK.",
+      "kind": "caption",
+      "fontSize": 28,
+      "fontFamily": "Noto Sans Bold",
+      "alignment": "center-with-insets",
+      "adjustment": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "road_narration",
+      "box": [
+        1222,
+        822,
+        1632,
+        903
+      ],
+      "text": "ŚLAD URYWA SIĘ\nPRZY POSTERUNKU.",
+      "kind": "caption",
+      "fontSize": 24,
+      "fontFamily": "Noto Sans Bold",
+      "alignment": "center-with-insets",
+      "adjustment": {
+        "x": 0,
+        "y": -1
+      }
+    }
+  ]
+}
