@@ -161,6 +161,55 @@ root.ASHEN_STORY_MILESTONES=Object.freeze({
   arena_30:Object.freeze({
     id:'arena_30',title:"Matka Skażenia · Przerwana więź",act:3,source:'arena',stage:30,
     text:"Po pokonaniu Matki Skażenia pulsujące światło w komorze przygasa. Z częściowo działającej konsoli odczytujecie ostatnie meldunki o stanie obiektu. Skażenie przestało być lokalnym problemem: zjawisko narastało wraz z kolejnymi próbami czerpania energii. W wykazie osób przekazanych do nadrzędnego kompleksu Ors odnajduje nazwisko Karela. Nie ma informacji, czy dotarł tam żywy. Teren, którego wcześniej udało się wyprowadzić ze strefy, potwierdza po powrocie, że Martwy Sektor był centrum całego przedsięwzięcia. Wasza następna droga prowadzi do jego zamkniętych bram."
+  }),
+  arena_31:Object.freeze({
+    id:'arena_31',title:"Wewnętrzna brama · Ostatnie rozkazy",act:4,source:'arena',stage:31,
+    text:"Przed wejściem do Martwego Sektora Teren przekazuje wam szkic kompleksu odtworzony z pamięci. Sam zostaje w Ostoi, by pomóc Boranowi przy wodociągach. Nera znów rusza z tobą i Orsem na zwiad. Po starciu przy śluzie odkrywacie, że dawne systemy wojskowej ochrony nadal uznają kompleks za działającą placówkę. Wśród przedwojennych oznaczeń widać świeżą pieczęć Straży Źródeł. Nie jesteście tu pierwszymi ludźmi, którzy próbowali podporządkować sobie pozostawioną technologię."
+  }),
+  arena_33:Object.freeze({
+    id:'arena_33',title:"Tunel 8 · Głos zza ściany",act:4,source:'arena',stage:33,
+    text:"Po starciu w podziemnych korytarzach odgłos waszych kroków miesza się z trzaskiem starego interkomu. Ktoś z trudem wypowiada imię Nery. Rozpoznaje głos Karela, lecz połączenie urywa się, zanim zdąży odpowiedzieć. Ors znajduje na ścianie schemat kompleksu: część tuneli prowadzi do Czarnej Stacji, gdzie dawniej przetrzymywano rannych. Nera długo milczy, a potem rusza dalej. Tym razem trop nie jest kartką ani przypuszczeniem."
+  }),
+  arena_35:Object.freeze({
+    id:'arena_35',title:"Czarna Stacja · Powrót Karela",act:4,source:'arena',stage:35,
+    text:"Po walce z medykiem odnajdujecie Karela w jednej z odizolowanych sal. Jest żywy, choć zbyt osłabiony, by walczyć. Nera pyta wprost o dokumenty Egzekutora. Karel nie zaprzecza. «Chciałem zyskać czas dla Ostoi. Za umorzenie części długu zgodziłem się na przerwę w dostawach. Kiedy zrozumiałem, że chcą przejąć ujęcie na stałe, było za późno. Nie miałem prawa decydować za wszystkich». Ors pomaga mu wstać. O rozliczeniu tej decyzji porozmawiacie w Ostoi; teraz trzeba go wyprowadzić."
+  }),
+  arena_36:Object.freeze({
+    id:'arena_36',title:"Echo-6 · Żołnierze bez wojny",act:4,source:'arena',stage:36,
+    text:"Po odprowadzeniu osłabionego Karela do bezpiecznego miejsca wracacie w głąb kompleksu. W hangarze, po pokonaniu jednostki Echo-6, widzicie kolejne nieczynne stanowiska. Oznaczenia wskazują, że dawna placówka badała wykorzystanie energii do podtrzymywania ludzi i maszyn. Straż Źródeł przywróciła część urządzeń do pracy, mimo że ich pierwotne zabezpieczenia dawno przestały działać. Nera zauważa, że syntetyczne jednostki wciąż odbierają rozkazy. Komuś zależało na tym, by dawni obrońcy kompleksu nadal pilnowali jego tajemnicy."
+  }),
+  arena_39:Object.freeze({
+    id:'arena_39',title:"Ostatnia warta · Cena potęgi",act:4,source:'arena',stage:39,
+    text:"W sali dowodzenia, po pokonaniu Komendanta Ostatniej Warty, odnajdujecie nagrane przemówienie jednego z przywódców Straży Źródeł. Zapowiadał, że po uruchomieniu Rdzenia Otchłani nie będą już potrzebowali zgody żadnej osady. Chcieli kontrolować nie tylko wodę, ale również energię, od której zależało działanie całej infrastruktury. Ostatnie zapisy wskazują jednak, że rozkazy zaczęły pochodzić bezpośrednio z rdzenia. Nie wiadomo, czy przywódca nadal nim kieruje, czy sam stał się częścią tego, co miał opanować."
+  }),
+  arena_40:Object.freeze({
+    id:'arena_40',title:"Strażnik Zero · Wrota Otchłani",act:4,source:'arena',stage:40,
+    text:"Po pokonaniu Strażnika Zero kompleks na chwilę cichnie. Z przerywanego sygnału radiowego odzywa się Teren: według odczytów, które pozostawił w Sektorze C, źródło zaburzeń wciąż działa głębiej. Zniszczenie strażnika nie odetnie wpływu rdzenia na otaczające instalacje. Teren informuje również, że Dagan dotarł z Karelem do Ostoi. Karel przeżył, ale problem, który pomógł wywołać, pozostaje nierozwiązany. Za otwartymi wrotami widać oznaczenie najniższego szybu: Delta. To ostatnia droga do Rdzenia Otchłani."
+  }),
+  arena_41:Object.freeze({
+    id:'arena_41',title:"Szyb Delta · Studnia pod światem",act:5,source:'arena',stage:41,
+    text:"Za wartownikiem Szybu Delta schodzicie tam, gdzie stare oznaczenia przestają odpowiadać mapie Terena. Przez skraj pomostu widać głęboką komorę, w której migocze zimne światło. Rury prowadzą zarówno do instalacji wodnych, jak i do urządzeń rozprowadzających energię. Ors dostrzega świeże ślady napraw na konstrukcji, która powinna być martwa od lat. Ktoś nie tylko otworzył ten kompleks, ale próbował uczynić z niego podstawę nowego porządku."
+  }),
+  arena_43:Object.freeze({
+    id:'arena_43',title:"Zawory · Uwolniony szlak",act:5,source:'arena',stage:43,
+    text:"Po starciu z Operatorem Ciśnieniowym docieracie do rozdzielni dawnej sieci. Teren przez radio rozpoznaje jej przeznaczenie: instalacje przy rdzeniu wpływają na pracę podległych im urządzeń, także tych doprowadzających wodę do powierzchni. W Ostoi przygotowano już naprawy, lecz dopóki zakłócenia wracają, nie da się ustabilizować dostaw. Nera przekazuje Terenowi odczyt z zachowanego panelu. Po raz pierwszy macie realną szansę przywrócić wodę mieszkańcom bez kolejnej umowy ze Strażą Źródeł."
+  }),
+  arena_45:Object.freeze({
+    id:'arena_45',title:"Kapłan Reaktora · Złamana obietnica",act:5,source:'arena',stage:45,
+    text:"W komorze Kapłana Reaktora, po starciu, znajdujecie ołtarz z części dawnego wyposażenia i symbol kropli przerobiony na znak rdzenia. Na ocalałym nagraniu dawni pracownicy Straży Źródeł obiecują sobie niezależność od głodu i niedoboru energii. W późniejszym zapisie mówią już o oddaniu wszystkich decyzji istocie w głębi kompleksu. Ors wyłącza nagranie. To, co miało dać ludziom wolność od niedoborów, stało się źródłem ich posłuszeństwa."
+  }),
+  arena_46:Object.freeze({
+    id:'arena_46',title:"Analityk Rdzenia · Człowiek w maszynie",act:5,source:'arena',stage:46,
+    text:"Po pokonaniu Analityka wciąż działające ekrany pokazują archiwalne obrazy centrum sterowania. Nera rozpoznaje przywódcę z nagrania w Martwym Sektorze. Na kolejnych zapisach jego ciało coraz wyraźniej zespala się z aparaturą, aż przestaje opuszczać komorę rdzenia. Ostatnie decyzje są podpisywane nie jego imieniem, lecz oznaczeniem «Serce Otchłani». Nie wiadomo, gdzie kończy się jego wola, a gdzie zaczyna działanie anomalii. Wiadomo, że przejęcie instalacji nie może trwać dłużej."
+  }),
+  arena_49:Object.freeze({
+    id:'arena_49',title:"Przed ostatnimi wrotami",act:5,source:'arena',stage:49,
+    text:"Po starciu z Arcywartownikiem wchodzicie do ostatniej sterowni. Teren potwierdza przez radio, że jeżeli więź istoty z instalacjami zostanie przerwana, kompleks straci możliwość narzucania rozkazów sieci. Nera patrzy w stronę światła za wrotami. «Nie musimy ratować całego świata. Zacznijmy od tego, żeby Ostoja mogła przeżyć następny dzień». Ors pozostaje przy przejściu, aby pilnować drogi odwrotu. Przed wami ostatnia komora."
+  }),
+  arena_50:Object.freeze({
+    id:'arena_50',title:"Ostoja · Woda pośród popiołów",act:5,source:'arena',stage:50,
+    paragraphs:Object.freeze(["Po pokonaniu Serca Otchłani pulsująca energia powoli cichnie. Rozkazy przestają docierać do innych instalacji, a część dawnych systemów gaśnie. Nera i Ors wyprowadzają cię przez szyby Delta. Teren potwierdza, że udało się odseparować sieć Ostoi od zakłóceń rdzenia. Zwycięstwo nie cofa skażenia ani nie przywraca świata sprzed Upadku, ale daje osadzie szansę na odbudowę.","Po powrocie do Ostoi Teren i Boran kończą naprawy. Przy ujęciu znów słychać szum wody. Karel publicznie przyznaje się do zawarcia umowy ze Strażą Źródeł i rezygnuje z dowodzenia, dopóki mieszkańcy nie zdecydują, czy mogą mu ponownie zaufać. Dagan pomaga rozwozić zapasy potrzebującym. Nera stoi obok ciebie, patrząc na ludzi zbierających się przy wodociągu. «W końcu możemy ruszyć dalej nie dlatego, że musimy uciekać, lecz dlatego, że sami tego chcemy».","Nie wszystkie posterunki Straży Źródeł ucichły. Z odzyskanych map wynika, że poza poznanymi Pustkowiami istnieją dalsze, odizolowane instalacje. Nie wiadomo, kto je kontroluje ani co jeszcze pamiętają. Na razie Ostoja ma wodę, a ty masz miejsce, do którego warto wracać. Twoja pierwsza kronika dobiegła końca. Świat ASHEN dopiero się przed tobą otwiera."]),
+    text:"Po pokonaniu Serca Otchłani pulsująca energia powoli cichnie. Rozkazy przestają docierać do innych instalacji, a część dawnych systemów gaśnie. Nera i Ors wyprowadzają cię przez szyby Delta. Teren potwierdza, że udało się odseparować sieć Ostoi od zakłóceń rdzenia. Zwycięstwo nie cofa skażenia ani nie przywraca świata sprzed Upadku, ale daje osadzie szansę na odbudowę. Po powrocie do Ostoi Teren i Boran kończą naprawy. Przy ujęciu znów słychać szum wody. Karel publicznie przyznaje się do zawarcia umowy ze Strażą Źródeł i rezygnuje z dowodzenia, dopóki mieszkańcy nie zdecydują, czy mogą mu ponownie zaufać. Dagan pomaga rozwozić zapasy potrzebującym. Nera stoi obok ciebie, patrząc na ludzi zbierających się przy wodociągu. «W końcu możemy ruszyć dalej nie dlatego, że musimy uciekać, lecz dlatego, że sami tego chcemy». Nie wszystkie posterunki Straży Źródeł ucichły. Z odzyskanych map wynika, że poza poznanymi Pustkowiami istnieją dalsze, odizolowane instalacje. Nie wiadomo, kto je kontroluje ani co jeszcze pamiętają. Na razie Ostoja ma wodę, a ty masz miejsce, do którego warto wracać. Twoja pierwsza kronika dobiegła końca. Świat ASHEN dopiero się przed tobą otwiera."
   })
 });
 })(window);
