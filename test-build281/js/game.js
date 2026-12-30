@@ -6470,10 +6470,14 @@ const BUNKER_UPCOMING_ROOMS=[
   stages:['Lokalny nasłuch radiowy','Odbieranie próśb o pomoc i zleceń','Przechwytywanie zakodowanych transmisji','Lokalizowanie odległych źródeł sygnału','Odkrywanie rzadkich wydarzeń i tajemnic Pustkowi']},
  {id:'armory',name:'Zbrojownia',detail:'Przygotowanie i specjalizacja uzbrojenia',art:true,
   stages:['Podstawowe przygotowanie uzbrojenia','Proste modyfikacje uzbrojenia','Specjalizacja uzbrojenia','Zaawansowane modyfikacje uzbrojenia','Unikatowe modyfikacje uzbrojenia']},
- {id:'anomalyLab',name:'Laboratorium Anomalii',detail:'Badania artefaktów i rezonansu'},
- {id:'hydroponics',name:'Hydroponika',detail:'Podziemne uprawy'},
- {id:'command',name:'Centrum dowodzenia',detail:'Plany, zwiad i rozpoznanie'},
- {id:'power',name:'Elektrownia',detail:'Zasilanie schronu'}
+ {id:'anomalyLab',name:'Laboratorium Anomalii',detail:'Badania artefaktów i rezonansu',art:true,
+  stages:['Podstawowa obserwacja artefaktów','Analiza właściwości artefaktów','Pomiary energii anomalnej','Porównywanie i analiza rezonansu','Zaawansowane badania artefaktów i rezonansu']},
+ {id:'hydroponics',name:'Hydroponika',detail:'Podziemne uprawy',art:true,
+  stages:['Prowizoryczne uprawy warzyw','Podstawowa hydroponika z obiegiem wody','Zróżnicowane uprawy i filtracja','Rozbudowana hala uprawowa','Zautomatyzowane podziemne gospodarstwo']},
+ {id:'command',name:'Centrum dowodzenia',detail:'Plany, zwiad i rozpoznanie',art:true,
+  stages:['Podstawowe planowanie wypraw','Kartografia i dokumentowanie rozpoznania','Cyfrowa analiza terenu','Zaawansowane planowanie i rozpoznanie','Zintegrowane centrum strategiczne']},
+ {id:'power',name:'Elektrownia',detail:'Zasilanie schronu',art:true,
+  stages:['Awaryjne zasilanie schronu','Rozbudowa magazynu energii','Sterowanie rozdziałem energii','Stabilne zasilanie modułów schronu','Zintegrowane zarządzanie energią schronu']}
 ];
 let bunkerUpcomingOwner282=null,bunkerUpcomingSelected282=null,bunkerUpcomingLevels282={};
 function bunkerUpcomingSync282(){
@@ -6492,7 +6496,7 @@ function bunkerUpcomingSet282(id,level){
  bunkerUpcomingLevels282[id]=level;return true;
 }
 function bunkerUpcomingImage282(room,level){
- return `<img class="b282-art" src="./assets/bunker/rooms/${room.id}-level${level}.webp?v=281-v28-3" alt="${room.name} — wizualizacja poziomu ${level}/5" width="1439" height="810">`;
+ return `<img class="b282-art" src="./assets/bunker/rooms/${room.id}-level${level}.webp?v=281-v28-7" alt="${room.name} — wizualizacja poziomu ${level}/5" width="1439" height="810">`;
 }
 function bunkerUpcomingOverview(){
  bunkerUpcomingSync282();
